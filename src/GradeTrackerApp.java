@@ -101,5 +101,6 @@ public class GradeTrackerApp {
 
         System.out.println("\n=== Top Student ===");
         topStudent.displayDetails();
+
     }
 }
