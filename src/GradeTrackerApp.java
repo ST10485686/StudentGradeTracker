@@ -30,6 +30,7 @@ public class GradeTrackerApp {
             }
         }
         System.out.println("Exiting...");
+
     }
 
     // Method to add a new student (supports HonorsStudent)
@@ -101,6 +102,7 @@ public class GradeTrackerApp {
 
         System.out.println("\n=== Top Student ===");
         topStudent.displayDetails();
+
 
     }
 }

@@ -9,7 +9,6 @@ public class Student {
         this.id = id;
         this.name = name;
         this.grades = grades;
-
     }
 
     // Getters and Setters

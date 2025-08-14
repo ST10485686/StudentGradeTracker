@@ -14,6 +14,7 @@ public class HonorsStudent extends Student {
     public void displayDetails() {
         System.out.printf("ID: %s | Name: %s (Honors: %s) | Avg: %.2f%n",
                 getId(), getName(), honorAward, calculateAverage());
+
     }
 }
 
