@@ -1,17 +1,17 @@
-
 public class Student {
-    private String id;
-    private String name;
-    private int[] grades;
+    private final String id;
+    private final String name;
+    private final int[] grades;
 
-    //Constructor
+    // Constructor
     public Student(String id, String name, int[] grades) {
         this.id = id;
         this.name = name;
-        this.grades = grades;
+        // Defensive copy so original array can’t be modified externally
+        this.grades = grades.clone();
     }
 
-    // Getters and Setters
+    // Getters
     public String getId() {
         return id;
     }
@@ -20,17 +20,18 @@ public class Student {
         return name;
     }
 
+    // Return a copy to prevent outside modification
     public int[] getGrades() {
-        return grades;
+        return grades.clone();
     }
-// Calculate average grade
+
+    // Calculate average grade
     public double calculateAverage() {
         int sum = 0;
-        for (int grade : grades) { //
+        for (int grade : grades) {
             sum += grade;
         }
-        double v = (double) sum / grades.length;
-        return v;
+        return (double) sum / grades.length;
     }
 
     // Display student details
@@ -38,8 +39,9 @@ public class Student {
         System.out.printf("ID: %s | Name: %s | Avg: %.2f%n",
                 id, name, calculateAverage());
     }
+}
 
-    }
+
 
 
 
